@@ -1,9 +1,7 @@
-# Adulthood, Reviewed in One Sentence
+# Adulthood, Reviewed in One Sentence — one-line entry
 
-![make.fun](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0.svg)
-![rank](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/summylower-maker/mf-adulthood-review/rank.svg)
-![reward](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/summylower-maker/mf-adulthood-review/reward.svg)
+[![make.fun](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0.svg)](https://make.fun/c/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
+[![rank](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/summylower-maker/mf-adulthood-review/rank.svg)](https://make.fun/c/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
+[![reward](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/summylower-maker/mf-adulthood-review/reward.svg)](https://make.fun/c/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
 
-[Adulthood, Reviewed in One Sentence on make.fun](https://make.fun/c/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
-
-This repo holds a one-line entry for the "Adulthood, Reviewed in One Sentence" competition on make.fun.
+One-line entry for the [Adulthood, Reviewed in One Sentence](https://make.fun/c/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0) competition on make.fun.
